@@ -1,0 +1,24 @@
+﻿Indicador;Tema;Fonte;Período;Unidade;Sentido;Cálculo ou campo;Interpretação;Com dados;Ausentes;Cobertura (%)
+Homicidios_100mil;Segurança;VDE;2025;Vítimas por 100 mil hab.;Menor;Homicídio doloso × 100000 / Populacao_2025;Taxa anual sensível a poucos casos em cidades pequenas.;5570;1;99,98
+Estabelecimentos_10mil;Saúde;CNES;Dez/2025;Unidades por 10 mil hab.;Maior;Estabelecimentos_ativos_202512 × 10000 / Populacao_2025;Inclui estabelecimentos ativos de diferentes tipos.;5571;0;100,0
+Leitos_mil;Saúde;CNES;Dez/2025;Leitos por mil hab.;Maior;Leitos_existentes_202512 × 1000 / Populacao_2025;Pode haver atendimento a moradores de cidades vizinhas.;3603;1968;64,67
+Leitos_SUS_mil;Saúde;CNES;Dez/2025;Leitos SUS por mil hab.;Maior;Leitos_SUS_202512 × 1000 / Populacao_2025;Os leitos SUS já fazem parte dos leitos totais.;3603;1968;64,67
+Registros_profissionais_mil;Saúde;CNES;Dez/2025;Registros por mil hab.;Contexto;Registros_profissionais_202512 × 1000 / Populacao_2025;Uma mesma pessoa pode ter vários registros.;5571;0;100,0
+IDEB_anos_iniciais;Educação;Inep;2025;Nota de 0 a 10;Maior;IDEB_publica_anos_iniciais_2025;Rede pública. Compare a mesma etapa entre municípios.;5478;93;98,33
+IDEB_anos_finais;Educação;Inep;2025;Nota de 0 a 10;Maior;IDEB_publica_anos_finais_2025;Rede pública. Compare a mesma etapa entre municípios.;5491;80;98,56
+IDEB_ensino_medio;Educação;Inep;2025;Nota de 0 a 10;Maior;IDEB_publica_ensino_medio_2025;Rede pública. Compare a mesma etapa entre municípios.;5428;143;97,43
+Escolas_10mil;Educação;Censo Escolar;2025;Escolas por 10 mil hab.;Contexto;Escolas_ativas_2025 × 10000 / Populacao_2025;A demanda depende da população em idade escolar.;5571;0;100,0
+Vinculos_mil;Emprego;Novo Caged;Dez/2025;Vínculos por mil hab.;Maior;Estoque_empregos_202512 × 1000 / Populacao_2025;Vínculos formais localizados na cidade. Não mede desemprego.;5563;8;99,86
+Saldo_empregos_mil;Emprego;Novo Caged;2025;Saldo por mil hab.;Maior;Saldo_empregos_2025 × 1000 / Populacao_2025;Admissões menos desligamentos. Pode ser negativo.;5571;0;100,0
+PIB_per_capita;Economia;IBGE;2023;R$ por habitante;Contexto;PIB_per_capita_R$_2023;Produção por habitante. Não equivale à renda familiar.;5570;1;99,98
+Agua;Saneamento;SINISA IAG0001;2025;%;Maior;Pop_rede_agua_pct_2025;População atendida pela rede de água.;5196;375;93,27
+Esgoto;Saneamento;SINISA IES0001;2025;%;Maior;Pop_rede_esgoto_pct_2025;População atendida pela rede coletora.;2830;2741;50,8
+Tratamento_esgoto;Saneamento;SINISA IES0007;2025;%;Maior;Domicilios_coleta_tratamento_esgoto_pct_2025;Domicílios com coleta e tratamento.;1820;3751;32,67
+Coleta_residuos;Saneamento;SINISA IRS0001;2025;%;Maior;Pop_coleta_residuos_pct_2025;População atendida pela coleta domiciliar.;4863;708;87,29
+Coleta_seletiva;Saneamento;SINISA IRS0005;2025;%;Maior;Pop_coleta_seletiva_direta_pct_2025;População com coleta seletiva direta.;4863;708;87,29
+Risco_inundacao;Saneamento;SINISA IGR0001;2025;%;Menor;Domicilios_urbanos_risco_inundacao_pct_2025;Domicílios urbanos sujeitos a risco de inundação.;4802;769;86,2
+Banda_larga_100;Internet;Anatel;Dez/2025;Acessos por 100 hab.;Maior;Banda_larga_fixa_202512 × 100 / Populacao_2025;Assinaturas, inclusive empresariais. A taxa pode passar de 100.;5570;1;99,98
+Fibra;Internet;Anatel;Dez/2025;%;Maior;Fibra_pct_acessos_202512;Participação da fibra nos acessos existentes.;5570;1;99,98
+Aluguel_m2;Moradia;FipeZAP;Nov/2026;R$/m²;Menor;Aluguel_residencial_R$_m2_202611;Preço médio anunciado. A comparação se restringe às cidades com dados.;36;5535;0,65
+Temperatura;Clima;INMET;Jan–nov/2026;°C;Contexto;Temperatura_media_C_202601_11;Média das estações válidas. A faixa desejada depende do usuário.;288;5283;5,17
+Chuva;Clima;INMET;Jan–nov/2026;mm/dia;Contexto;Chuva_media_mm_dia_202601_11;Média por dia completo. O período não cobre o ano inteiro.;161;5410;2,89

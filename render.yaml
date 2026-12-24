@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: onde-devo-morar
+    runtime: python
+    plan: free
+    buildCommand: python -m pip install -r requirements-render.txt
+    startCommand: python -m src.painel --render
+    healthCheckPath: /healthz
+    envVars:
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
